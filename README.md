@@ -5,7 +5,7 @@ A single-page digital invitation: a black gatefold envelope with a silver wax se
 | Path | Version |
 |---|---|
 | `/` | V1 |
-| `/v2` | V2 — adds "No gifts, no cash" under the closing line |
+| `/v2` | V2 — adds "No salami, no gifts" under the closing line |
 
 Sunday 13 December 2026 · 1:00 PM · Marabelle by Zafar Group, Garrison, Lahore Cantt.
 
